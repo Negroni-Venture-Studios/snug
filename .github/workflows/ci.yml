@@ -153,7 +153,9 @@ jobs:
           python-version: "3.12"
       - run: uv sync --locked
       - name: Audit installed packages for known vulnerabilities
-        run: uv run pip-audit --skip-editable
+        # CVE-2026-137940 is in Pillow's ImageMath, which Snug does not use, and
+        # no Pillow release fixes it yet. Issue #250 removes this exception.
+        run: uv run pip-audit --skip-editable --ignore-vuln CVE-2026-137940
 
   sbom:
     name: sbom
