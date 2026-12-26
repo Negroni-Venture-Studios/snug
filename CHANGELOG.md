@@ -4,6 +4,10 @@ All notable changes to Snug are recorded here. The format follows [Keep a Change
 
 ## [Unreleased]
 
+## [1.4.1] - 2026-12-26
+
+Security updates to Django and pypdf.
+
 ### Security
 
 - Snug now runs on Django 6.1.4. It fixes seven security problems, and one of them is critical.
@@ -341,7 +345,8 @@ External security audits found these.
 - Project documents: README, contributing guide, security policy, code of conduct, trademarks note, and agent instructions.
 - DESIGN.md, recording the architecture, the agreed decisions, and the front-end design, with clickable mockups and the Snug logo in `docs/design/`.
 
-[Unreleased]: https://github.com/Negroni-Venture-Studios/snug/compare/v1.4.0...HEAD
+[Unreleased]: https://github.com/Negroni-Venture-Studios/snug/compare/v1.4.1...HEAD
+[1.4.1]: https://github.com/Negroni-Venture-Studios/snug/compare/v1.4.0...v1.4.1
 [1.4.0]: https://github.com/Negroni-Venture-Studios/snug/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/Negroni-Venture-Studios/snug/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/Negroni-Venture-Studios/snug/compare/v1.1.3...v1.2.0
