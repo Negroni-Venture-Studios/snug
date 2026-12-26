@@ -4,6 +4,11 @@ All notable changes to Snug are recorded here. The format follows [Keep a Change
 
 ## [Unreleased]
 
+### Security
+
+- Snug now runs on Django 6.1.4. It fixes seven security problems, and one of them is critical.
+- pypdf 7.4.1 limits how much memory a crafted PDF can use when an admin uploads it.
+
 ## [1.4.0] - 2026-11-24
 
 Links for a whole firm: one link for several people or everyone at an email domain, each reading under their own address, and blocking one person on a link. Also, changing the backup bucket or key on a running server, and a new setup link for an admin stuck resetting.
