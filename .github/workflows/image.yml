@@ -371,7 +371,7 @@ jobs:
           assert result.stdout.split() == ['False', 'cannot-answer'], result.stdout
           "
           test -z "$(ls probe/outbox)"
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
       - name: The converter's tests, under gVisor
         # The converter runs under gVisor, which differs from Linux in places:
         # it follows a link to a folder despite O_NOFOLLOW. Its view needs
